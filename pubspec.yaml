@@ -1,0 +1,20 @@
+name: lib_guard
+description: Keeps a Dart or Flutter codebase tidy with size limits, widget rules and one-way layers, plus a baseline that can only shrink.
+version: 0.1.0
+repository: https://github.com/mucahitsimsek/lib_guard
+topics: [architecture, lint, testing, cli]
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  analyzer: ">=8.0.0 <14.0.0"
+  path: ^1.9.0
+  yaml: ^3.1.2
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
+
+executables:
+  lib_guard:
